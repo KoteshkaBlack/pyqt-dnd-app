@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.git/
+.venv/
+venv/
+last_state.json
+.github/

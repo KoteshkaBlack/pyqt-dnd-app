@@ -1,0 +1,18 @@
+# PyCharm / JetBrains IDE
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbsdb
+
+# Project specific
+last_state.json
